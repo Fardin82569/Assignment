@@ -1,0 +1,178 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.font-open-sans{
+    font-family: 'Open Sans',sans-serif;
+    font: optical sizing 0;
+}
+ .image-container {
+  position: relative;
+  width: 400px; /* or 100% */
+}
+
+.image-container img {
+  width: 100%;
+  display: block;
+}
+.image-container {
+  position: relative;
+  width: 100%;
+}
+
+.image-container img {
+  width: 100%;
+  height: auto;
+}
+
+.banner-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+}
+  
+  {color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+.nav{
+    background-color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header{
+    background-color: #FFFFFF;
+}
+.nav{
+    width: 169px;
+    height: 60px;
+    max-width: 1100px;
+    height: 92px;
+    padding: 0 20px;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;}
+nav .menu {
+    display: flex;
+    list-style-type: none;
+    width: 1360px;
+    height: 379px;
+    gap: 40px;
+    align-items: center;
+}
+
+nav .menu a {
+ font-size: 16px;
+    color: #000000;
+    text-decoration: none;
+    justify-content: center;
+}
+.btn{
+    background-color: #30B868;
+    border: none;
+    padding: 12px 16px 12px 16px;
+    width: 164px;
+    height: 44px;
+    gap: 8px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: semi-bold;
+    display: flex;
+    }
+    
+    #banner{
+        border: 1px solid #000000;
+        display: flex;
+        justify-content: space-between;
+        align-items: center; 
+    }
+    #banner .banner-content h8{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    #banner .banner-content h6{
+        font-width: 770px;
+        font: height 168px;
+    }
+    #banner .banner-content p{
+        font-width: 1360px;
+        font-height: 60px;
+        font weight: 400;
+    }
+    #banner .banner-content button{
+        background-color: #30B868;
+        border: none;
+        padding: 12px 16px 12px 16px;
+        width: 164px;
+        height: 44px;
+        gap: 8px;
+        border-radius: 4px;
+        font-size: 16px;
+        font-weight: semi-bold;
+    }
+#notes{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 0px 100px 0px;
+}
+#notes .notes-content h8{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+ #notes .notes-content h6{
+    font-width: 770px;
+    font: height 168px; }
+#notes .notes-content p{
+    font-width: 1360px;
+    font-height: 60px;
+    font weight: 400;
+}
+#notes .notes-content button{
+    background-color: #30B868;
+    border: none;
+    padding: 12px 16px 12px 16px;
+    width: 164px;
+    height: 44px;
+    gap: 8px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: semi-bold;
+}
+#footer{
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+}
+#footer p{
+    font-size: 14px;
+    color: #000000;
+    text-decoration: none;
+}
+#footer .menu {
+    display: flex;
+    list-style-type: none;
+    width: 1360px;
+    height: 379px;
+    gap: 40px;
+    align-items: center;
+}
+.text {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+}
